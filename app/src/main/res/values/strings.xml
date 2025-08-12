@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Campus Treasure Hunt</string>
+
+    <!-- Hunt Title -->
+    <string name="hunt_title">OSU Campus Treasure Hunt</string>
+
+    <!-- Rules -->
+    <string-array name="hunt_rules">
+        <item>Welcome to the OSU Campus Treasure Hunt!</item>
+        <item></item>
+        <item>Rules:</item>
+        <item>1. Follow the clues to find each location on campus</item>
+        <item>2. Use the compass to help guide your direction</item>
+        <item>3. Press Found It! when you reach the location</item>
+        <item>4. You must be within 10 meters of the target</item>
+        <item>5. Complete all clues to finish the hunt</item>
+        <item></item>
+        <item>Tips:</item>
+        <item>- The compass shows direction to your target</item>
+        <item>- Motion detection helps track your movement</item>
+        <item>- Use hints if you get stuck</item>
+        <item></item>
+        <item>Good luck!</item>
+    </string-array>
+
+    <!-- Clue 1 - Valley Library -->
+    <string name="clue1_text">Where knowledge flows like rivers of books, and students gather to study with quiet looks. Seek the place where Valley meets learning\'s call.</string>
+    <string name="clue1_hint">This building has \'Valley\' in its name and is the main library on campus.</string>
+    <string name="clue1_info">The Valley Library is the main library at Oregon State University. It serves as the heart of academic research and study for the campus community. The library offers extensive collections, study spaces, and research support services.</string>
+
+    <!-- Clue 2 - Kelley Engineering -->
+    <string name="clue2_text">Where future engineers design and create, in a building that bears a special name. Find the hall where Kelley\'s legacy remains.</string>
+    <string name="clue2_hint">This engineering building is named after someone with the last name \'Kelley\'.</string>
+    <string name="clue2_info">Kelley Engineering Center houses the College of Engineering at Oregon State University. Named after a prominent figure in OSU\'s engineering history, this building is where students learn to solve tomorrow\'s engineering challenges through innovation and design.</string>
+</resources>
